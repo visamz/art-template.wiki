@@ -16,7 +16,7 @@
 {{/if}}
 ```
 
-[查看语法与演示](https://visamz.github.io/art-template/doc/syntax-simple.html)
+[查看语法与演示](https://github.com/visamz/art-template/wiki/%E7%AE%80%E6%B4%81%E8%AF%AD%E6%B3%95%E7%89%88)
 
 ###	原生语法
 
@@ -30,4 +30,4 @@
 <% } %>
 ```
 
-[查看语法与演示](https://visamz.github.io/art-template/doc/syntax-native.html)
+[查看语法与演示](https://github.com/visamz/art-template/wiki/%E5%8E%9F%E7%94%9F-js-%E6%A8%A1%E6%9D%BF%E8%AF%AD%E6%B3%95%E7%89%88)
